@@ -1,0 +1,5 @@
+<svg width="800" height="600" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="600" fill="#f5f8ff"/>
+  <rect x="60" y="60" width="680" height="480" rx="30" fill="#d7e0ff"/>
+  <text x="400" y="320" font-family="Inter, sans-serif" font-size="42" fill="#344ec3" text-anchor="middle">Interior Design Consultation</text>
+</svg>

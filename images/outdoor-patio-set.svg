@@ -1,0 +1,5 @@
+<svg width="800" height="600" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="600" fill="#eefbf2"/>
+  <rect x="40" y="40" width="720" height="520" fill="#d8edd8" rx="24"/>
+  <text x="400" y="320" font-family="Inter, sans-serif" font-size="44" fill="#2a6f3b" text-anchor="middle">Outdoor Patio Set</text>
+</svg>

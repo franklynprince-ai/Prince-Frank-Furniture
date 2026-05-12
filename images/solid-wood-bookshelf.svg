@@ -1,0 +1,5 @@
+<svg width="800" height="600" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="600" fill="#f9f8f3"/>
+  <rect x="40" y="40" width="720" height="520" fill="#e9e2d3" rx="24"/>
+  <text x="400" y="320" font-family="Inter, sans-serif" font-size="44" fill="#6a4f2b" text-anchor="middle">Solid Wood Bookshelf</text>
+</svg>
